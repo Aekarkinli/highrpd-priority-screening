@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visual verification</title>
+<style>
+:root{--bg:#f6f6f4;--fg:#1d1d1b;--muted:#6b6b66;--card:#fff;--line:#d8d8d2;--acc:#1f5fbf}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b1a;--fg:#ecece8;--muted:#a3a39c;--card:#262624;--line:#3b3b38;--acc:#79a8ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif}
+header{display:flex;gap:16px;align-items:center;padding:8px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header b{font-size:15px}#prog{color:var(--muted)}main{display:flex;gap:16px;padding:12px 16px;flex-wrap:wrap}
+#wrap{position:relative;background:#000;flex:none}canvas{display:block;cursor:crosshair}
+aside{flex:1;min-width:280px;max-width:420px}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}
+button{font:inherit;padding:6px 10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;margin:2px}
+button.on{outline:2px solid var(--acc)}button.big{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 10px}
+.k{display:inline-block;min-width:18px;padding:0 4px;border:1px solid var(--line);border-radius:4px;font-size:12px;text-align:center;margin-right:6px}
+.muted{color:var(--muted)}#done{color:#2e8b57;font-weight:600}
+</style></head><body>
+<header><b>Visual verification</b><span id="prog"></span>
+<button id="prev">&larr; Previous</button><button id="next">Next &rarr;</button>
+<button id="exp">Download results (JSON)</button><span id="done"></span></header>
+<main><div id="wrap"><canvas id="cv"></canvas></div>
+<aside>
+<div class="card" id="instr"></div>
+<div class="card" id="ctrl"></div>
+<div class="card muted" style="font-size:12px">Results are kept in this browser while you work. When finished, press <b>Download results</b> and send the file.</div>
+</aside></main>
+<script>
+/*ITEMS*/
+const KEY='verify_results_v1';
+let R={};try{R=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){R={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(R))}catch(e){}};
+let idx=0;try{idx=+localStorage.getItem(KEY+'_idx')||0}catch(e){}
+const cv=document.getElementById('cv'),cx=cv.getContext('2d');let D=640,img=new Image(),mode='line',cur=null;
+const COL={0:'#ff3b30',1:'#2f80ff',2:'#ffcc00'};
+function size(){D=Math.max(480,Math.min(window.innerHeight-90,window.innerWidth-460,960));cv.width=cv.height=D;draw()}
+function it(){return ITEMS[idx]}
+function rec(){const i=it();if(!R[i.id])R[i.id]=i.task==='A'?{shapes:[],flag:null}:{label:null};return R[i.id]}
+function load(){const i=it();cur=null;img=new Image();img.onload=draw;img.src=i.img;panel();prog();try{localStorage.setItem(KEY+'_idx',idx)}catch(e){}}
+function prog(){const a=ITEMS.filter(x=>x.task==='A'),b=ITEMS.filter(x=>x.task==='B');
+ const da=a.filter(x=>R[x.id]&&(R[x.id].shapes.length||R[x.id].flag)).length,db=b.filter(x=>R[x.id]&&R[x.id].label).length;
+ document.getElementById('prog').textContent=`Item ${idx+1}/${ITEMS.length} · Task A ${da}/${a.length} · Task B ${db}/${b.length}`;
+ document.getElementById('done').textContent=(da===a.length&&db===b.length)?'All items completed':''}
+function draw(){const i=it();cx.clearRect(0,0,D,D);if(img.complete)cx.drawImage(img,0,0,D,D);const s=D/640;
+ cx.lineWidth=2;
+ for(const b of i.boxes){const [c,x,y,w,h]=b;cx.strokeStyle=i.task==='A'?COL[c]:'#ff8c00';cx.setLineDash(i.task==='A'?[6,4]:[]);
+  cx.strokeRect((x-w/2)*D,(y-h/2)*D,w*D,h*D)}cx.setLineDash([]);
+ if(i.task==='A'){const r=rec();for(const sh of r.shapes.concat(cur?[cur]:[])){cx.strokeStyle=sh.kind==='line'?'#00ff88':'#ff00ff';cx.lineWidth=2.5;cx.beginPath();
+  sh.pts.forEach((p,k)=>{const X=p[0]*s,Y=p[1]*s;k?cx.lineTo(X,Y):cx.moveTo(X,Y)});if(sh.kind==='area'&&sh!==cur)cx.closePath();cx.stroke();
+  for(const p of sh.pts){cx.fillStyle=cx.strokeStyle;cx.fillRect(p[0]*s-2,p[1]*s-2,4,4)}}}}
+function panel(){const i=it(),ins=document.getElementById('instr'),c=document.getElementById('ctrl');
+ if(i.task==='A'){ins.innerHTML=`<b>Task A · trace distress extent</b><p>Dashed boxes are the annotations (red line crack, blue block cracking, yellow pothole). <b>Line cracks:</b> click along the centre of each crack, continuing beyond the box if the crack continues; press <span class="k">Enter</span> to finish a crack. Branches can be traced as separate lines. <b>Block cracking / potholes:</b> switch to Area and click the outline of the affected area, then <span class="k">Enter</span>.</p>`;
+  const r=rec();c.innerHTML=`<div><button id="mL" class="${mode==='line'?'on':''}"><span class="k">L</span>Line</button><button id="mA" class="${mode==='area'?'on':''}"><span class="k">A</span>Area</button></div>
+  <div><button id="fin"><span class="k">Enter</span>Finish shape</button><button id="und"><span class="k">Z</span>Undo point</button><button id="clr">Clear tile</button></div>
+  <div style="margin-top:6px"><button id="nod" class="${r.flag==='no_visible'?'on':''}">No visible distress in a box</button><button id="uns" class="${r.flag==='unsure'?'on':''}">Unsure</button></div>
+  <p class="muted">Shapes on this tile: ${r.shapes.length}</p>`;
+  mL.onclick=()=>{mode='line';panel()};mA.onclick=()=>{mode='area';panel()};fin.onclick=finish;und.onclick=undo;
+  clr.onclick=()=>{r.shapes=[];cur=null;save();panel();draw();prog()};
+  nod.onclick=()=>{r.flag=r.flag==='no_visible'?null:'no_visible';save();panel();prog()};uns.onclick=()=>{r.flag=r.flag==='unsure'?null:'unsure';save();panel();prog()}}
+ else{ins.innerHTML=`<b>Task B · detections</b><p>Orange boxes are automatic detections. Judge the pavement <b>inside the boxes</b> at full zoom if needed.</p>`;
+  const r=rec(),L=[['distress','Real distress (crack, pothole) in at least one box'],['repair','Only repair, patch or sealed crack in the boxes'],['none','No distress in any box (joint, marking, shadow, stain, texture)'],['unsure','Cannot judge']];
+  c.innerHTML=L.map((l,k)=>`<button class="big ${r.label===l[0]?'on':''}" data-v="${l[0]}"><span class="k">${k+1}</span>${l[1]}</button>`).join('');
+  c.querySelectorAll('button').forEach(b=>b.onclick=()=>{r.label=b.dataset.v;save();panel();prog();setTimeout(()=>go(1),150)})}}
+function finish(){if(cur&&cur.pts.length>=2){rec().shapes.push(cur);rec().flag=null;save()}cur=null;draw();panel();prog()}
+function undo(){if(cur&&cur.pts.length){cur.pts.pop();if(!cur.pts.length)cur=null}else{const r=rec();if(r.shapes.length){cur=r.shapes.pop();save()}}draw();panel()}
+cv.addEventListener('click',e=>{if(it().task!=='A')return;const b=cv.getBoundingClientRect(),s=640/D;const p=[(e.clientX-b.left)*s,(e.clientY-b.top)*s];
+ if(!cur)cur={kind:mode,pts:[]};cur.pts.push(p.map(v=>Math.round(v*10)/10));draw()});
+function go(d){if(cur)finish();idx=Math.max(0,Math.min(ITEMS.length-1,idx+d));load()}
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+document.addEventListener('keydown',e=>{const i=it();if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);
+ else if(i.task==='A'){if(e.key==='Enter')finish();else if(e.key==='z'||e.key==='Z')undo();else if(e.key==='l'||e.key==='L'){mode='line';panel()}else if(e.key==='a'||e.key==='A'){mode='area';panel()}}
+ else if('1234'.includes(e.key)){const v=['distress','repair','none','unsure'][+e.key-1];rec().label=v;save();panel();prog();setTimeout(()=>go(1),150)}});
+exp.onclick=()=>{const blob=new Blob([JSON.stringify({saved:new Date().toISOString(),results:R},null,1)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='verification_results.json';a.click()};
+window.addEventListener('resize',size);size();load();
+</script></body></html>

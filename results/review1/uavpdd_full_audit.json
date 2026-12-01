@@ -1,0 +1,9 @@
+{
+ "images": 716,
+ "pairs": 114827,
+ "flagged": 0,
+ "flagged_gap_gt10": 0,
+ "max_inliers": 114,
+ "inliers_p999": 70.0,
+ "flagged_pairs": []
+}

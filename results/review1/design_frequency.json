@@ -1,0 +1,50 @@
+{
+ "designs": 17,
+ "frames": 83,
+ "k": 8,
+ "frames_ever_in_ref_top10": 20,
+ "frames_in_ref_top10_ge80": 5,
+ "frames_in_ref_top10_all": 1,
+ "core_frames": [
+  "DJI_20230707094944_0232",
+  "DJI_20230707094947_0235",
+  "DJI_20230707094948_0236",
+  "DJI_20230707094949_0237",
+  "DJI_20230707094950_0238"
+ ],
+ "core_blocks": [
+  "DJI_r2_b7"
+ ],
+ "core_recovered_by_detection_ge80": 3,
+ "core_in_det_top10_any": 4,
+ "frames_ever_in_ref_crit": 47,
+ "frames_ref_crit_all": 0,
+ "blocks_of_ever_top10": {
+  "DJI_r2_b7": 9,
+  "1x_r2_b5": 4,
+  "DJI_r0_b5": 4,
+  "DJI_r2_b6": 1,
+  "dji_43": 1,
+  "dji_46": 1
+ },
+ "ref_top10_overlap_with_base": [
+  1.0,
+  0.625,
+  0.75,
+  0.875,
+  0.875,
+  0.875,
+  0.75,
+  0.25,
+  0.875,
+  0.75,
+  0.75,
+  0.875,
+  0.5,
+  1.0,
+  0.875,
+  1.0,
+  1.0
+ ],
+ "median_rank_range_core": 20.0
+}

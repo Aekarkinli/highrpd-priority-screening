@@ -1,0 +1,50 @@
+{
+ "y11s_s42": {
+  "annotated": 3404,
+  "detected": 3077,
+  "matched": 1516,
+  "confused": 182,
+  "missed": 1888,
+  "false": 1561
+ },
+ "y11s_s123": {
+  "annotated": 3404,
+  "detected": 3021,
+  "matched": 1499,
+  "confused": 173,
+  "missed": 1905,
+  "false": 1522
+ },
+ "y11s_s3407": {
+  "annotated": 3404,
+  "detected": 2888,
+  "matched": 1441,
+  "confused": 187,
+  "missed": 1963,
+  "false": 1447
+ },
+ "y8s_s42": {
+  "annotated": 3404,
+  "detected": 3492,
+  "matched": 1502,
+  "confused": 192,
+  "missed": 1902,
+  "false": 1990
+ },
+ "y8s_s123": {
+  "annotated": 3404,
+  "detected": 3582,
+  "matched": 1555,
+  "confused": 203,
+  "missed": 1849,
+  "false": 2027
+ },
+ "y8s_s3407": {
+  "annotated": 3404,
+  "detected": 3551,
+  "matched": 1507,
+  "confused": 187,
+  "missed": 1897,
+  "false": 2044
+ }
+}

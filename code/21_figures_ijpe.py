@@ -8,7 +8,7 @@ from importlib import import_module
 sys.path.insert(0, 'code'); from inventory import *
 RA = import_module('18_revision_analyses')
 plt.rcParams.update({'font.size': 8, 'font.family': 'serif', 'axes.linewidth': 0.6, 'figure.dpi': 300, 'pdf.fonttype': 42, 'ps.fonttype': 42, 'mathtext.fontset': 'stix', 'font.serif': ['STIXGeneral', 'DejaVu Serif']})
-COL = {0: '#0072B2', 1: '#D55E00', 2: '#009E73'}; NAME = {0: 'line', 1: 'block', 2: 'pit'}   # Okabe-Ito palette
+COL = {0: '#0072B2', 1: '#D55E00', 2: '#009E73'}; NAME = {0: 'linear cracking', 1: 'interconnected cracking', 2: 'pothole'}   # Okabe-Ito palette
 BC = {'Low': '#dddddd', 'Moderate': '#fdd49e', 'High': '#fc8d59', 'Critical': '#b30000'}; BL = list(BC)
 HALO = [pe.Stroke(linewidth=3.2, foreground='white'), pe.Normal()]
 TAG = 'y11s_stretch'; RV = json.load(open(f'results/revision/{TAG}/revision.json')); RUNS = RV['runs']; RUN = RUNS[0]; T = RV['t_sel']
@@ -44,19 +44,19 @@ hb = ax[0].hexbin(g, p0, gridsize=25, bins='log', cmap='Blues', mincnt=1, linewi
 for t in [25, 50, 75]: ax[0].axvline(t, color='k', lw=0.4, ls=':'); ax[0].axhline(t, color='k', lw=0.4, ls=':')
 cb = fig.colorbar(hb, ax=ax[0], fraction=0.046, pad=0.02); cb.set_label('tiles (log)', fontsize=6); cb.ax.tick_params(labelsize=5.5)
 ax[0].set_xlabel('Score from reference annotations'); ax[0].set_ylabel('Score from detections')
-ax[0].set_title('(a) Tiles, one seed', fontsize=7.5)
+ax[0].set_title('(a) Tiles, one training run', fontsize=7.5)
 cm = np.array(RV[f't{T:.2f}']['tile_cm']); cmn = cm / cm.sum(1, keepdims=True)
 ax[1].imshow(cmn, cmap='Blues', vmin=0, vmax=1)
 for i in range(4):
     for j in range(4): ax[1].text(j, i, f'{100*cmn[i,j]:.0f}%', ha='center', va='center', fontsize=6, color='white' if cmn[i, j] > 0.5 else 'black')
 ax[1].set_xticks(range(4)); ax[1].set_xticklabels(BL, fontsize=6); ax[1].set_yticks(range(4)); ax[1].set_yticklabels(BL, fontsize=6)
 ax[1].set_xlabel('Band from detections'); ax[1].set_ylabel('Band from reference')
-ax[1].set_title('(b) Tile bands, three seeds: $\\kappa_w$ = %.2f' % mt['qwk'][0], fontsize=7.5)
+ax[1].set_title('(b) Tile bands, three runs: QWK = %.2f' % mt['qwk'][0], fontsize=7.5)
 ax[2].scatter(Gref.S_VMPS, Gmean, s=11, color=COL[1], lw=0); ax[2].plot([0, 100], [0, 100], 'k-', lw=0.6)
 for t in [25, 50, 75]: ax[2].axvline(t, color='k', lw=0.4, ls=':'); ax[2].axhline(t, color='k', lw=0.4, ls=':')
 ax[2].set_xlabel('Frame score from reference'); ax[2].set_ylabel('Frame score from detections')
-ax[2].set_title('(c) Frames (n = %d), seed mean' % len(Gref), fontsize=7.5)
-ax[2].text(0.03, 0.97, '$\\rho$ = %.2f\nMAE = %.1f\nwithin one band %.1f%%' % (mg['spearman'][0], mg['mae'][0], 100 * mg['adjacent'][0]), transform=ax[2].transAxes, fontsize=6, va='top')
+ax[2].set_title('(c) Frames (n = %d), mean of three runs' % len(Gref), fontsize=7.5)
+ax[2].text(0.03, 0.97, '$\\rho$ = %.2f\nMAE = %.1f\ntop-10%% recall %.2f' % (mg['spearman'][0], mg['mae'][0], mg['topk_recall'][0]), transform=ax[2].transAxes, fontsize=6, va='top')
 for a in [ax[0], ax[2]]: a.set_xlim(-2, 102); a.set_ylim(-2, 102); a.set_aspect('equal'); a.spines[['top', 'right']].set_visible(False)
 plt.tight_layout(); plt.savefig('figures/fig_error_propagation.pdf'); plt.savefig('figures/fig_error_propagation.png', dpi=200); plt.close()
 
@@ -64,10 +64,10 @@ plt.tight_layout(); plt.savefig('figures/fig_error_propagation.pdf'); plt.savefi
 fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.6))
 for rv, lab, c in [(RV, 'YOLO11s', '#0072B2'), (RV8, 'YOLOv8s', '#D55E00')]:
     v = pd.DataFrame(rv['val_curve']); ax[0].errorbar(v.t, v.val_qwk, yerr=v.val_qwk_sd, fmt='o-', ms=3, lw=1.2, capsize=1.5, color=c, label=lab)
-ax[0].set_ylabel('Tile $\\kappa_w$ on validation tiles'); ax[0].set_title('(a) Selection on validation tiles', fontsize=8); ax[0].legend(frameon=False, fontsize=6.5)
+ax[0].set_ylabel('Tile QWK on validation tiles'); ax[0].set_title('(a) Selection on validation tiles', fontsize=8); ax[0].legend(frameon=False, fontsize=6.5)
 tc = pd.DataFrame(RV['test_curve'])
-for key, lab, c, ls in [('tile_rho', "tile $\\rho$", '#0072B2', '--'), ('tile_qwk', 'tile $\\kappa_w$', '#D55E00', '--'),
-                        ('grp_rho', "frame $\\rho$", '#0072B2', '-'), ('grp_qwk', 'frame $\\kappa_w$', '#D55E00', '-'), ('grp_crit', 'frame Critical recall', '#009E73', '-')]:
+for key, lab, c, ls in [('tile_rho', "tile $\\rho$", '#0072B2', '--'), ('tile_qwk', 'tile QWK', '#D55E00', '--'),
+                        ('grp_rho', "frame $\\rho$", '#0072B2', '-'), ('grp_qwk', 'frame QWK', '#D55E00', '-'), ('grp_crit', 'frame Critical recall', '#009E73', '-')]:
     ax[1].plot(tc.t, tc[key], marker='o', ms=2.5, lw=1.1, ls=ls, color=c, label=lab)
 ax[1].set_ylabel('Agreement on test set (YOLO11s)'); ax[1].set_title('(b) Test set', fontsize=8); ax[1].legend(frameon=False, fontsize=6, loc='upper right')
 for a in ax:
@@ -89,15 +89,15 @@ def frame_panel(ax, sub, col, npit, title):
     ax.text(0.02, -0.03, f'{(C1-C0+1)*640*0.0063:.0f} m x {(R1-R0+1)*640*0.0063:.0f} m', transform=ax.transAxes, fontsize=5.5, va='top')
 
 
-LEG = [mp.Patch(fc=BC[b], ec='k', lw=0.3, label=b) for b in BC] + [plt.Line2D([], [], marker='o', color=COL[2], ls='', ms=3, label='pit present')]
+LEG = [mp.Patch(fc=BC[b], ec='k', lw=0.3, label=b) for b in BC] + [plt.Line2D([], [], marker='o', color=COL[2], ls='', ms=3, label='pothole present')]
 cand = Gref[Gref.n_tiles >= 30].copy(); cand['pred'] = G0.loc[cand.index].S_VMPS; cand['d'] = (cand.S_VMPS - cand.pred).abs()
 pick = [cand.sort_values('S_VMPS', ascending=False).index[0], cand.sort_values('d', ascending=False).index[0]]
 TT = D.assign(s_gt=g, s_pred=p0, N_pit_pred=Fp0.N_pit.values)
 fig, axs = plt.subplots(2, 2, figsize=(7.2, 5.4))
 for k, s in enumerate(pick):
     sub = TT[TT.src == s]; gr_, pr_ = Gref.loc[s], G0.loc[s]
-    frame_panel(axs[k, 0], sub, 's_gt', 'N_pit', f'({"abcd"[2*k]}) frame {s}, reference annotations\nline {int(gr_.N_line)}, block {int(gr_.N_block)}, pit {int(gr_.N_pit)}; frame score {gr_.S_VMPS:.1f}')
-    frame_panel(axs[k, 1], sub, 's_pred', 'N_pit_pred', f'({"abcd"[2*k+1]}) frame {s}, detections\nline {int(pr_.N_line)}, block {int(pr_.N_block)}, pit {int(pr_.N_pit)}; frame score {pr_.S_VMPS:.1f}')
+    frame_panel(axs[k, 0], sub, 's_gt', 'N_pit', f'({"abcd"[2*k]}) frame {s}, reference annotations\nlinear {int(gr_.N_line)}, interconnected {int(gr_.N_block)}, potholes {int(gr_.N_pit)}; frame score {gr_.S_VMPS:.1f}')
+    frame_panel(axs[k, 1], sub, 's_pred', 'N_pit_pred', f'({"abcd"[2*k+1]}) frame {s}, detections\nlinear {int(pr_.N_line)}, interconnected {int(pr_.N_block)}, potholes {int(pr_.N_pit)}; frame score {pr_.S_VMPS:.1f}')
 fig.legend(handles=LEG, loc='lower center', ncol=5, frameon=False, bbox_to_anchor=(0.5, -0.005), fontsize=7)
 plt.tight_layout(rect=(0, 0.03, 1, 1)); plt.savefig('figures/fig_frame_map.pdf'); plt.close()
 print('frame map frames', pick)
@@ -105,7 +105,7 @@ print('frame map frames', pick)
 # ---------- agreement and failure examples: reference boxes solid with white halo, detections dashed with black halo
 TT['db'] = band(TT.s_pred).cat.codes - band(TT.s_gt).cat.codes; TT['n_pred_pit'] = Fp0.N_pit.values
 ex = [(TT[(TT.db == 0) & (TT.s_gt > 60)].sample(1, random_state=1).stem.iloc[0], 'agreement'),
-      (TT[(TT.db == 0) & (TT.n_pred_pit > 0) & (TT.N_pit > 0)].sample(1, random_state=4).stem.iloc[0], 'agreement, pit found'),
+      (TT[(TT.db == 0) & (TT.n_pred_pit > 0) & (TT.N_pit > 0)].sample(1, random_state=4).stem.iloc[0], 'agreement, pothole found'),
       (TT[(TT.db == 0) & (TT.s_gt.between(25, 50))].sample(1, random_state=5).stem.iloc[0], 'agreement'),
       (TT[(TT.db <= -2) & (TT.s_pred == 0)].sample(1, random_state=2).stem.iloc[0], 'missed tile'),
       (TT[(TT.db >= 2)].sample(1, random_state=3).stem.iloc[0], 'over-scored'),

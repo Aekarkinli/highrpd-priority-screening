@@ -1,0 +1,1363 @@
+{
+ "threshold": 0.15,
+ "A": [
+  {
+   "id": "A_DJI_20230707095052_0299_640_02_05",
+   "stem": "DJI_20230707095052_0299_640_02_05"
+  },
+  {
+   "id": "A_DJI_20230707094943_0231_640_05_09",
+   "stem": "DJI_20230707094943_0231_640_05_09"
+  },
+  {
+   "id": "A_DJI_20230707094939_0227_640_05_08",
+   "stem": "DJI_20230707094939_0227_640_05_08"
+  },
+  {
+   "id": "A_DJI_20230707094716_0091_640_08_08",
+   "stem": "DJI_20230707094716_0091_640_08_08"
+  },
+  {
+   "id": "A_DJI_20230707094706_0083_640_04_05",
+   "stem": "DJI_20230707094706_0083_640_04_05"
+  },
+  {
+   "id": "A_1x00152_640_11_10",
+   "stem": "1x00152_640_11_10"
+  },
+  {
+   "id": "A_DJI_20230707095052_0299_640_01_03",
+   "stem": "DJI_20230707095052_0299_640_01_03"
+  },
+  {
+   "id": "A_DJI_20230707095052_0299_640_05_03",
+   "stem": "DJI_20230707095052_0299_640_05_03"
+  },
+  {
+   "id": "A_DJI_20230707095053_0300_640_02_04",
+   "stem": "DJI_20230707095053_0300_640_02_04"
+  },
+  {
+   "id": "A_DJI_20230707094951_0239_640_04_05",
+   "stem": "DJI_20230707094951_0239_640_04_05"
+  },
+  {
+   "id": "A_DJI_20230707094717_0092_640_07_08",
+   "stem": "DJI_20230707094717_0092_640_07_08"
+  },
+  {
+   "id": "A_DJI_20230707094954_0242_640_08_12",
+   "stem": "DJI_20230707094954_0242_640_08_12"
+  },
+  {
+   "id": "A_DJI_20230707094709_0086_640_01_06",
+   "stem": "DJI_20230707094709_0086_640_01_06"
+  },
+  {
+   "id": "A_DJI_20230707094704_0082_640_01_07",
+   "stem": "DJI_20230707094704_0082_640_01_07"
+  },
+  {
+   "id": "A_DJI_20230707094953_0241_640_08_10",
+   "stem": "DJI_20230707094953_0241_640_08_10"
+  },
+  {
+   "id": "A_DJI_20230707094704_0082_640_03_05",
+   "stem": "DJI_20230707094704_0082_640_03_05"
+  },
+  {
+   "id": "A_DJI_20230707094708_0085_640_02_07",
+   "stem": "DJI_20230707094708_0085_640_02_07"
+  },
+  {
+   "id": "A_DJI_20230707095055_0302_640_05_04",
+   "stem": "DJI_20230707095055_0302_640_05_04"
+  },
+  {
+   "id": "A_1x00148_640_01_12",
+   "stem": "1x00148_640_01_12"
+  },
+  {
+   "id": "A_DJI_20230707095057_0304_640_02_09",
+   "stem": "DJI_20230707095057_0304_640_02_09"
+  },
+  {
+   "id": "A_DJI_20230707095053_0300_640_01_07",
+   "stem": "DJI_20230707095053_0300_640_01_07"
+  },
+  {
+   "id": "A_DJI_20230707094944_0232_640_08_09",
+   "stem": "DJI_20230707094944_0232_640_08_09"
+  },
+  {
+   "id": "A_DJI_20230707094958_0245_640_06_05",
+   "stem": "DJI_20230707094958_0245_640_06_05"
+  },
+  {
+   "id": "A_DJI_20230707094940_0228_640_02_10",
+   "stem": "DJI_20230707094940_0228_640_02_10"
+  },
+  {
+   "id": "A_DJI_20230707094706_0083_640_06_06",
+   "stem": "DJI_20230707094706_0083_640_06_06"
+  },
+  {
+   "id": "A_1x00154_640_10_09",
+   "stem": "1x00154_640_10_09"
+  },
+  {
+   "id": "A_1x00147_640_02_08",
+   "stem": "1x00147_640_02_08"
+  },
+  {
+   "id": "A_1x00156_640_11_06",
+   "stem": "1x00156_640_11_06"
+  },
+  {
+   "id": "A_DJI_20230707095049_0296_640_01_03",
+   "stem": "DJI_20230707095049_0296_640_01_03"
+  },
+  {
+   "id": "A_DJI_20230707094958_0245_640_02_07",
+   "stem": "DJI_20230707094958_0245_640_02_07"
+  },
+  {
+   "id": "A_DJI_20230707094716_0091_640_06_04",
+   "stem": "DJI_20230707094716_0091_640_06_04"
+  },
+  {
+   "id": "A_1x00142_640_10_08",
+   "stem": "1x00142_640_10_08"
+  },
+  {
+   "id": "A_DJI_20230707094718_0093_640_02_04",
+   "stem": "DJI_20230707094718_0093_640_02_04"
+  },
+  {
+   "id": "A_1x00142_640_13_10",
+   "stem": "1x00142_640_13_10"
+  },
+  {
+   "id": "A_DJI_20230707094959_0246_640_08_10",
+   "stem": "DJI_20230707094959_0246_640_08_10"
+  },
+  {
+   "id": "A_1x00152_640_10_09",
+   "stem": "1x00152_640_10_09"
+  },
+  {
+   "id": "A_1x00150_640_09_08",
+   "stem": "1x00150_640_09_08"
+  },
+  {
+   "id": "A_DJI_20230707094936_0224_640_03_04",
+   "stem": "DJI_20230707094936_0224_640_03_04"
+  },
+  {
+   "id": "A_1x00149_640_07_09",
+   "stem": "1x00149_640_07_09"
+  },
+  {
+   "id": "A_DJI_20230707094942_0230_640_07_06",
+   "stem": "DJI_20230707094942_0230_640_07_06"
+  },
+  {
+   "id": "A_DJI_20230707094942_0230_640_04_06",
+   "stem": "DJI_20230707094942_0230_640_04_06"
+  },
+  {
+   "id": "A_1x00151_640_04_09",
+   "stem": "1x00151_640_04_09"
+  },
+  {
+   "id": "A_DJI_20230707094941_0229_640_03_10",
+   "stem": "DJI_20230707094941_0229_640_03_10"
+  },
+  {
+   "id": "A_1x00145_640_09_09",
+   "stem": "1x00145_640_09_09"
+  },
+  {
+   "id": "A_DJI_20230707095058_0305_640_06_08",
+   "stem": "DJI_20230707095058_0305_640_06_08"
+  },
+  {
+   "id": "A_1x00142_640_11_10",
+   "stem": "1x00142_640_11_10"
+  },
+  {
+   "id": "A_DJI_20230707094958_0245_640_05_05",
+   "stem": "DJI_20230707094958_0245_640_05_05"
+  },
+  {
+   "id": "A_DJI_20230707095100_0307_640_05_05",
+   "stem": "DJI_20230707095100_0307_640_05_05"
+  },
+  {
+   "id": "A_DJI_20230707094938_0226_640_01_08",
+   "stem": "DJI_20230707094938_0226_640_01_08"
+  },
+  {
+   "id": "A_DJI_20230707094946_0234_640_05_05",
+   "stem": "DJI_20230707094946_0234_640_05_05"
+  },
+  {
+   "id": "A_DJI_20230707094956_0244_640_04_10",
+   "stem": "DJI_20230707094956_0244_640_04_10"
+  },
+  {
+   "id": "A_DJI_20230707094937_0225_640_04_05",
+   "stem": "DJI_20230707094937_0225_640_04_05"
+  },
+  {
+   "id": "A_DJI_20230707094718_0093_640_00_05",
+   "stem": "DJI_20230707094718_0093_640_00_05"
+  },
+  {
+   "id": "A_DJI_20230707094959_0246_640_00_08",
+   "stem": "DJI_20230707094959_0246_640_00_08"
+  },
+  {
+   "id": "A_1x00147_640_02_10",
+   "stem": "1x00147_640_02_10"
+  },
+  {
+   "id": "A_DJI_20230707094940_0228_640_07_05",
+   "stem": "DJI_20230707094940_0228_640_07_05"
+  },
+  {
+   "id": "A_DJI_20230707094703_0081_640_02_07",
+   "stem": "DJI_20230707094703_0081_640_02_07"
+  },
+  {
+   "id": "A_DJI_20230707094939_0227_640_08_07",
+   "stem": "DJI_20230707094939_0227_640_08_07"
+  },
+  {
+   "id": "A_DJI_20230707094721_0095_640_06_08",
+   "stem": "DJI_20230707094721_0095_640_06_08"
+  },
+  {
+   "id": "A_DJI_20230707095055_0302_640_00_05",
+   "stem": "DJI_20230707095055_0302_640_00_05"
+  },
+  {
+   "id": "A_DJI_20230707094713_0089_640_03_08",
+   "stem": "DJI_20230707094713_0089_640_03_08"
+  },
+  {
+   "id": "A_DJI_20230707095053_0300_640_07_03",
+   "stem": "DJI_20230707095053_0300_640_07_03"
+  },
+  {
+   "id": "A_1x00146_640_04_10",
+   "stem": "1x00146_640_04_10"
+  },
+  {
+   "id": "A_1x00144_640_00_08",
+   "stem": "1x00144_640_00_08"
+  },
+  {
+   "id": "A_1x00145_640_00_08",
+   "stem": "1x00145_640_00_08"
+  },
+  {
+   "id": "A_DJI_20230707094939_0227_640_01_09",
+   "stem": "DJI_20230707094939_0227_640_01_09"
+  },
+  {
+   "id": "A_1x00153_640_06_07",
+   "stem": "1x00153_640_06_07"
+  },
+  {
+   "id": "A_DJI_20230707094708_0084_640_05_05",
+   "stem": "DJI_20230707094708_0084_640_05_05"
+  },
+  {
+   "id": "A_DJI_20230707094719_0094_640_06_08",
+   "stem": "DJI_20230707094719_0094_640_06_08"
+  },
+  {
+   "id": "A_DJI_20230707094955_0243_640_00_08",
+   "stem": "DJI_20230707094955_0243_640_00_08"
+  },
+  {
+   "id": "A_DJI_20230707095100_0307_640_02_06",
+   "stem": "DJI_20230707095100_0307_640_02_06"
+  },
+  {
+   "id": "A_DJI_20230707094938_0226_640_03_06",
+   "stem": "DJI_20230707094938_0226_640_03_06"
+  },
+  {
+   "id": "A_DJI_20230707094721_0095_640_08_06",
+   "stem": "DJI_20230707094721_0095_640_08_06"
+  },
+  {
+   "id": "A_DJI_20230707094927_0215_640_03_05",
+   "stem": "DJI_20230707094927_0215_640_03_05"
+  },
+  {
+   "id": "A_DJI_20230707095055_0302_640_01_04",
+   "stem": "DJI_20230707095055_0302_640_01_04"
+  }
+ ],
+ "B": [
+  {
+   "id": "B_lr_00080_bottom_right_g00",
+   "stem": "lr_00080_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00080_bottom_right_g01",
+   "stem": "lr_00080_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00025_bottom_left_g01",
+   "stem": "lr_00025_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00042_top_right_g00",
+   "stem": "lr_00042_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00467_top_left_g01",
+   "stem": "lr_00467_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00368_top_right_g01",
+   "stem": "lr_00368_top_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00019_top_left_g01",
+   "stem": "lr_00019_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00493_top_left_g00",
+   "stem": "lr_00493_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00369_bottom_right_g01",
+   "stem": "lr_00369_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00499_bottom_right_g01",
+   "stem": "lr_00499_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00012_bottom_left_g01",
+   "stem": "lr_00012_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00450_top_left_g01",
+   "stem": "lr_00450_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00431_bottom_right_g01",
+   "stem": "lr_00431_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00444_bottom_left_g01",
+   "stem": "lr_00444_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00365_bottom_right_g01",
+   "stem": "lr_00365_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00038_top_left_g01",
+   "stem": "lr_00038_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00080_top_right_g00",
+   "stem": "lr_00080_top_right_g00",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00426_bottom_left_g00",
+   "stem": "lr_00426_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00469_bottom_left_g01",
+   "stem": "lr_00469_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00476_bottom_left_g01",
+   "stem": "lr_00476_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00489_bottom_right_g01",
+   "stem": "lr_00489_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00421_top_right_g01",
+   "stem": "lr_00421_top_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00027_top_left_g01",
+   "stem": "lr_00027_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00505_bottom_right_g00",
+   "stem": "lr_00505_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00402_top_left_g00",
+   "stem": "lr_00402_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00018_bottom_left_g01",
+   "stem": "lr_00018_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00417_top_right_g01",
+   "stem": "lr_00417_top_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00070_bottom_right_g00",
+   "stem": "lr_00070_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00468_bottom_right_g00",
+   "stem": "lr_00468_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00494_top_right_g00",
+   "stem": "lr_00494_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00502_bottom_left_g00",
+   "stem": "lr_00502_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00371_bottom_right_g00",
+   "stem": "lr_00371_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00385_bottom_left_g00",
+   "stem": "lr_00385_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00423_top_left_g00",
+   "stem": "lr_00423_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00367_top_right_g01",
+   "stem": "lr_00367_top_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00059_bottom_left_g01",
+   "stem": "lr_00059_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00481_bottom_left_g01",
+   "stem": "lr_00481_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00029_bottom_left_g01",
+   "stem": "lr_00029_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00502_bottom_right_g00",
+   "stem": "lr_00502_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00386_top_left_g00",
+   "stem": "lr_00386_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00420_bottom_right_g01",
+   "stem": "lr_00420_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00365_top_right_g01",
+   "stem": "lr_00365_top_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00083_top_left_g01",
+   "stem": "lr_00083_top_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00509_bottom_left_g01",
+   "stem": "lr_00509_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00003_bottom_left_g01",
+   "stem": "lr_00003_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00443_bottom_left_g01",
+   "stem": "lr_00443_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00495_top_left_g00",
+   "stem": "lr_00495_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00028_top_left_g01",
+   "stem": "lr_00028_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00069_bottom_right_g00",
+   "stem": "lr_00069_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00043_top_right_g00",
+   "stem": "lr_00043_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00387_bottom_left_g00",
+   "stem": "lr_00387_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00428_top_left_g00",
+   "stem": "lr_00428_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00490_top_left_g00",
+   "stem": "lr_00490_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00513_top_right_g00",
+   "stem": "lr_00513_top_right_g00",
+   "group": "unannotated",
+   "n_det": 3,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00378_bottom_right_g01",
+   "stem": "lr_00378_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00464_top_right_g00",
+   "stem": "lr_00464_top_right_g00",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00443_top_left_g00",
+   "stem": "lr_00443_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00371_bottom_right_g01",
+   "stem": "lr_00371_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00499_top_left_g01",
+   "stem": "lr_00499_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00020_top_left_g00",
+   "stem": "lr_00020_top_left_g00",
+   "group": "unannotated",
+   "n_det": 3,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00374_bottom_right_g01",
+   "stem": "lr_00374_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00383_top_left_g01",
+   "stem": "lr_00383_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00425_top_left_g00",
+   "stem": "lr_00425_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00073_bottom_left_g01",
+   "stem": "lr_00073_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00450_top_left_g00",
+   "stem": "lr_00450_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00424_top_right_g01",
+   "stem": "lr_00424_top_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00489_top_right_g01",
+   "stem": "lr_00489_top_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00023_bottom_left_g01",
+   "stem": "lr_00023_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00073_bottom_left_g00",
+   "stem": "lr_00073_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00057_top_left_g01",
+   "stem": "lr_00057_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00468_bottom_left_g01",
+   "stem": "lr_00468_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00380_bottom_left_g00",
+   "stem": "lr_00380_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00415_bottom_right_g00",
+   "stem": "lr_00415_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00366_bottom_right_g01",
+   "stem": "lr_00366_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00467_top_right_g00",
+   "stem": "lr_00467_top_right_g00",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00074_bottom_right_g00",
+   "stem": "lr_00074_bottom_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00370_top_right_g01",
+   "stem": "lr_00370_top_right_g01",
+   "group": "unannotated",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00030_top_left_g01",
+   "stem": "lr_00030_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00020_top_left_g01",
+   "stem": "lr_00020_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00434_bottom_left_g00",
+   "stem": "lr_00434_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00041_top_left_g01",
+   "stem": "lr_00041_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00480_bottom_right_g01",
+   "stem": "lr_00480_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 3,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00367_top_left_g01",
+   "stem": "lr_00367_top_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00027_bottom_left_g01",
+   "stem": "lr_00027_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00475_bottom_left_g01",
+   "stem": "lr_00475_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00464_top_left_g01",
+   "stem": "lr_00464_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00073_top_left_g01",
+   "stem": "lr_00073_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00366_top_right_g01",
+   "stem": "lr_00366_top_right_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00367_top_right_g00",
+   "stem": "lr_00367_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00447_top_right_g01",
+   "stem": "lr_00447_top_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00477_top_left_g01",
+   "stem": "lr_00477_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00366_bottom_left_g00",
+   "stem": "lr_00366_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00502_top_left_g01",
+   "stem": "lr_00502_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00368_bottom_left_g01",
+   "stem": "lr_00368_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00383_bottom_left_g00",
+   "stem": "lr_00383_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00508_bottom_left_g01",
+   "stem": "lr_00508_bottom_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00443_top_left_g01",
+   "stem": "lr_00443_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00091_top_right_g00",
+   "stem": "lr_00091_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00001_top_left_g00",
+   "stem": "lr_00001_top_left_g00",
+   "group": "unannotated",
+   "n_det": 5,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00483_top_left_g01",
+   "stem": "lr_00483_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00427_top_left_g00",
+   "stem": "lr_00427_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00492_bottom_left_g00",
+   "stem": "lr_00492_bottom_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00505_top_right_g00",
+   "stem": "lr_00505_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00435_top_left_g00",
+   "stem": "lr_00435_top_left_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00037_top_left_g01",
+   "stem": "lr_00037_top_left_g01",
+   "group": "unannotated",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00026_top_left_g01",
+   "stem": "lr_00026_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00084_top_left_g01",
+   "stem": "lr_00084_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00005_top_left_g01",
+   "stem": "lr_00005_top_left_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00516_top_right_g00",
+   "stem": "lr_00516_top_right_g00",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00432_bottom_right_g01",
+   "stem": "lr_00432_bottom_right_g01",
+   "group": "unannotated",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00020_bottom_right_g01",
+   "stem": "lr_00020_bottom_right_g01",
+   "group": "control",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00374_top_right_g00",
+   "stem": "lr_00374_top_right_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00038_bottom_left_g00",
+   "stem": "lr_00038_bottom_left_g00",
+   "group": "control",
+   "n_det": 5,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00083_top_left_g00",
+   "stem": "lr_00083_top_left_g00",
+   "group": "control",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00445_bottom_right_g01",
+   "stem": "lr_00445_bottom_right_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 2
+  },
+  {
+   "id": "B_lr_00480_bottom_right_g00",
+   "stem": "lr_00480_bottom_right_g00",
+   "group": "control",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00406_top_left_g01",
+   "stem": "lr_00406_top_left_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00016_top_left_g00",
+   "stem": "lr_00016_top_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00475_top_right_g00",
+   "stem": "lr_00475_top_right_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00514_top_left_g00",
+   "stem": "lr_00514_top_left_g00",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00469_bottom_left_g00",
+   "stem": "lr_00469_bottom_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00428_bottom_left_g00",
+   "stem": "lr_00428_bottom_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00035_top_right_g01",
+   "stem": "lr_00035_top_right_g01",
+   "group": "control",
+   "n_det": 8,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00480_bottom_left_g01",
+   "stem": "lr_00480_bottom_left_g01",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00438_top_left_g00",
+   "stem": "lr_00438_top_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00010_bottom_left_g00",
+   "stem": "lr_00010_bottom_left_g00",
+   "group": "control",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00076_top_right_g01",
+   "stem": "lr_00076_top_right_g01",
+   "group": "control",
+   "n_det": 3,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00002_top_right_g00",
+   "stem": "lr_00002_top_right_g00",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00438_bottom_left_g00",
+   "stem": "lr_00438_bottom_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00087_top_left_g00",
+   "stem": "lr_00087_top_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 2
+  },
+  {
+   "id": "B_lr_00059_bottom_right_g00",
+   "stem": "lr_00059_bottom_right_g00",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00532_bottom_left_g00",
+   "stem": "lr_00532_bottom_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00491_top_right_g01",
+   "stem": "lr_00491_top_right_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00405_top_right_g01",
+   "stem": "lr_00405_top_right_g01",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00501_bottom_right_g01",
+   "stem": "lr_00501_bottom_right_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00522_top_left_g01",
+   "stem": "lr_00522_top_left_g01",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00017_bottom_left_g01",
+   "stem": "lr_00017_bottom_left_g01",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00017_top_right_g01",
+   "stem": "lr_00017_top_right_g01",
+   "group": "control",
+   "n_det": 4,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00494_top_left_g01",
+   "stem": "lr_00494_top_left_g01",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00037_bottom_left_g00",
+   "stem": "lr_00037_bottom_left_g00",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00042_bottom_left_g00",
+   "stem": "lr_00042_bottom_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00010_bottom_left_g01",
+   "stem": "lr_00010_bottom_left_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00014_top_left_g00",
+   "stem": "lr_00014_top_left_g00",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00057_top_left_g00",
+   "stem": "lr_00057_top_left_g00",
+   "group": "control",
+   "n_det": 3,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00033_bottom_left_g01",
+   "stem": "lr_00033_bottom_left_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00028_bottom_left_g00",
+   "stem": "lr_00028_bottom_left_g00",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00505_top_right_g01",
+   "stem": "lr_00505_top_right_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00445_top_right_g01",
+   "stem": "lr_00445_top_right_g01",
+   "group": "control",
+   "n_det": 1,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00040_top_right_g01",
+   "stem": "lr_00040_top_right_g01",
+   "group": "control",
+   "n_det": 7,
+   "n_repair": 0
+  },
+  {
+   "id": "B_lr_00026_bottom_right_g01",
+   "stem": "lr_00026_bottom_right_g01",
+   "group": "control",
+   "n_det": 2,
+   "n_repair": 0
+  }
+ ],
+ "pool": {
+  "unannotated_with_detection": 210,
+  "annotated_with_detection": 976,
+  "unannotated": 390,
+  "all_valid": 1626
+ }
+}

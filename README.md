@@ -4,9 +4,10 @@ Code, partitions and results for the article
 
 > M. H. Kesikoglu, A. E. Karkınlı, *Propagation of detection errors into image-derived pavement inspection priority rankings from UAV imagery*, submitted to the International Journal of Pavement Engineering (2026).
 
-The study converts bounding-box detections of line cracks, block cracks and pits in high-altitude (50 m) UAV
-imagery into class-specific extent proxies, a 0-100 tile priority score and frame-level summaries, applies the same
-rules to the annotations, and measures how detection errors propagate into the priority ranking. Consecutive frames
+The study converts bounding-box detections of linear cracking, interconnected cracking and potholes (dataset labels
+line, block and pit) in UAV imagery taken at about 50 m into box-derived extent measures, a 0-100 tile priority
+score and frame-level summaries, applies the same rules to the annotations, and measures how detection errors
+propagate into the priority ranking. Consecutive frames
 of the HighRPD survey overlap on the ground, so the main experiments use a stretch-separated partition with a buffer,
 which is compared with the usual random and frame-separated partitions. UAV-PDD2023 serves as external data.
 
@@ -16,7 +17,8 @@ which is compared with the usual random and frame-separated partitions. UAV-PDD2
 |---|---|
 | `code/` | Numbered scripts of the pipeline (see below) and `inventory.py`, which defines the proxies, the score, the screening bands and the frame aggregation |
 | `data/splits/` | Random, frame-separated and stretch-separated partition lists of HighRPD, the pit-oversampled and size-matched training lists, the common contrast tiles and the Ultralytics dataset files |
-| `results/` | Tile index, annotation-based inventories, frame registration and overlap audit results, capture blocks, run inventory, proxy check outputs, and under `results/revision/` the analyses of the article |
+| `results/` | Tile index, annotation-based inventories, frame registration and overlap audit results, capture blocks, run inventory, and under `results/revision/` and `results/review1/` the analyses of the article |
+| `verification/` | Records of the manual checks: hand tracing inside HighRPD boxes (`trace_results.json`, `trace_results_2.json`), the visual audit of unannotated UAV-PDD2023 tiles with detections (`verification_results.json`) and the blind check of inspected tiles at native resolution (`verify_C_results.json`); the item lists are in `results/review1/` |
 | `results/runs/` | Evaluation summaries and tile inventories of every training run |
 | `figures/` | Figures of the article (PDF and PNG) |
 
@@ -63,7 +65,15 @@ Run every script from the repository root.
 | Run inventory | `27_run_inventory.py` | `results/run_inventory.csv` |
 | Exact error decomposition, checkpoint check, block sensitivity, UAV-PDD2023 view audit | `29_error_decomposition.py`, `30_checkpoint_check.py`, `31_block_sensitivity.py`, `32_uavpdd_view_audit.py` | `results/revision/*.json` |
 | Sequence-separated UAV-PDD2023 partition and its fine-tuning | `33_uavpdd_seq_split.py`, `04f_uavpdd_seq_queue.sh` | `data/uavpdd_tiles_seq/`, `runs/ft_uav_seq_*` |
-| Figures and tables | `09_figures_gt.py`, `19_fig_overlap.py`, `21_figures_ijpe.py`, `20_tables_ijpe.py` | `figures/`, `paper_ijpe/tables/` |
+| Clean validation subset (three overlapping validation frames removed) | `17b_clean_validation.py` | `data/splits/stretch_val.txt` |
+| Four alternative stretch-separated partitions, three runs each | `34_alt_stretch_splits.py`, `04i_alt_seeds_queue.sh` | `data/splits/alt*`, `runs/y11s_alt*` |
+| Evaluation of the partitions with one threshold per partition, partition and training variation | `45_eval_review_runs.py`, `50_partition_variance.py` | `results/review1/partition_variance.json` |
+| Common tiles of all five stretch-separated partitions | `54_common_tiles_partitions.py` | `results/review1/common_tiles_partitions.json` |
+| Operating point, error types (Shapley values over 24 correction orders), design frequency | `41_operating_point.py`, `38_error_types.py`, `39_design_frequency.py` | `results/review1/*.json` |
+| UAV-PDD2023 audit, coverage-matched tiling, inspection yield | `37_uavpdd_full_audit.py`, `40_external_coverage.py`, `42_inspection_yield.py` | `results/review1/*.json` |
+| Hand tracing inside HighRPD boxes and perturbation scenario | `49_make_trace.py`, `55_make_trace2.py`, `51_trace_analysis.py`, `48_pavecrack_proxy.py` | `results/review1/trace_analysis.json` |
+| Visual audit and blind check of inspected tiles | `36_verification_package.py`, `46_verification_analysis.py`, `56_make_verify_c.py`, `60_verify_c_analysis.py` | `results/review1/verification_analysis.json`, `results/review1/verify_c_analysis.json` |
+| Figures and tables | `09_figures_gt.py`, `19_fig_overlap.py`, `21_figures_ijpe.py`, `43_review_figures.py`, `57_fig_samples.py`, `61_fig_trace_examples.py`, `62_fig_proxy.py`, `20_tables_ijpe.py`, `44_tables_review.py`, `52_supp_tables.py`, `53_revision_tables.py` | `figures/`, table files |
 
 A complete reproduction from the released checkpoints is
 
@@ -83,7 +93,10 @@ python code/29_error_decomposition.py && python code/30_checkpoint_check.py && p
 python code/05_sam_proxy.py && python code/09_figures_gt.py && python code/19_fig_overlap.py && python code/21_figures_ijpe.py && python code/20_tables_ijpe.py
 ```
 
-Training from scratch runs `bash code/04d_stretch_queue.sh`, `bash code/04e_control_queue.sh` and `bash code/04f_uavpdd_seq_queue.sh` first. Detection
+The analyses added in release v1.2.0 run after these steps with `python code/17b_clean_validation.py`, `python code/34_alt_stretch_splits.py`,
+the scripts 37 to 62 in numerical order (the manual checks read their records from `verification/`), and the table scripts 44, 52 and 53.
+
+Training from scratch runs `bash code/04d_stretch_queue.sh`, `bash code/04e_control_queue.sh`, `bash code/04f_uavpdd_seq_queue.sh`, `bash code/04i_alt_seeds_queue.sh` and `bash code/04k_after_altseeds.sh` first. Detection
 accuracy is computed by the Ultralytics validation routine (confidence 0.001), independently of the operating
 threshold used for the inventories.
 

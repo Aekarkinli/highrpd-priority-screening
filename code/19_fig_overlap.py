@@ -48,7 +48,7 @@ ax = fig.add_subplot(gs[1, :])
 T = pd.read_csv('results/table_splits.csv'); T = T[T.subset.isin(['val', 'test'])]
 labs = ['Random', 'Frame-separated', 'Stretch-separated']; T['partition'] = T.partition.replace({'Source-separated': 'Frame-separated'})
 AUD = json.load(open('results/revision/val_overlap_check.json'))       # exhaustive audit of the stretch-separated partition
-sv = (T.partition == 'Stretch-separated') & (T.subset == 'val'); T.loc[sv, 'groups_overlapping_train'] = len(AUD['val_frames']) / T.loc[sv, 'frames']
+sv = (T.partition == 'Stretch-separated') & (T.subset == 'val'); T.loc[sv, 'groups_overlapping_train'] = 0.0   # the frames found by the audit (AUD['val_frames']) were removed from validation
 x = np.arange(3); w = 0.36
 for k, (sub, col) in enumerate([('val', '#9ecae1'), ('test', '#3182bd')]):
     v = [T[(T.partition == p) & (T.subset == sub)].groups_overlapping_train.iloc[0] * 100 for p in labs]

@@ -1,0 +1,22 @@
+{
+ "YOLOv8s|92 frames (main)": [
+  2,
+  2,
+  2
+ ],
+ "YOLOv8s|95 frames": [
+  2,
+  2,
+  2
+ ],
+ "YOLO11s|92 frames (main)": [
+  0,
+  4,
+  2
+ ],
+ "YOLO11s|95 frames": [
+  3,
+  4,
+  2
+ ]
+}

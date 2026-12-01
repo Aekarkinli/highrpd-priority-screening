@@ -29,7 +29,7 @@ for det in ['y11s', 'y8s']:
     out[det] = {}
     for name, m in DEF.items():
         gblk = Gref.index.map(lambda s: m.get(blocks[s], blocks[s])).values
-        ci = RA.boot(gblk, stats, 1000, seed=7)
+        ci = RA.boot(gblk, stats, 1000, seed=1)
         rng = np.random.default_rng(7); bl = pd.unique(gblk); pos = {b: np.where(gblk == b)[0] for b in bl}
         D = [stats(np.concatenate([pos[b] for b in rng.choice(bl, len(bl), replace=True)]))['diff'] for _ in range(1000)]
         out[det][name] = dict(n_blocks=len(bl), point=stats(np.arange(len(Gref))), ci=ci, diff_le0=float(np.mean(np.array(D) <= 0)))

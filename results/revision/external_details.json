@@ -7,8 +7,8 @@
   "tiles": 9756,
   "tiles_without_annotation": 5848,
   "zero_shot_share_empty_tiles_with_detection": [
-   0.3735750113999088,
-   0.02280530314766915
+   0.40868673050615595,
+   0.08257321918866428
   ]
  },
  "gsd_matched": {
@@ -19,8 +19,8 @@
   "tiles": 3252,
   "tiles_without_annotation": 1217,
   "zero_shot_share_empty_tiles_with_detection": [
-   0.5212270610791564,
-   0.08325629920395686
+   0.527800602574637,
+   0.09130160683364229
   ]
  },
  "finetune_test_tiles_without_annotation": 859,
@@ -29,15 +29,17 @@
  "ft_uav_coco_s3407_share_empty_tiles_with_detection": 0.013969732246798603,
  "ft_uav_coco_s42_share_empty_tiles_with_detection": 0.023282887077997673,
  "ft_uav_highrpd_s42_share_empty_tiles_with_detection": 0.02211874272409779,
+ "ft_uav_stretch_fullval_s42_share_empty_tiles_with_detection": 0.03958090803259604,
  "ft_uav_stretch_s123_share_empty_tiles_with_detection": 0.03608847497089639,
  "ft_uav_stretch_s3407_share_empty_tiles_with_detection": 0.024447031431897557,
- "ft_uav_stretch_s42_share_empty_tiles_with_detection": 0.03958090803259604,
+ "ft_uav_stretch_s42_share_empty_tiles_with_detection": 0.02211874272409779,
  "finetune_seq_test_tiles_without_annotation": 737,
  "finetune_seq_test_tiles": 1284,
  "ft_uav_seq_coco_s123_share_empty_tiles_with_detection": 0.016282225237449117,
  "ft_uav_seq_coco_s3407_share_empty_tiles_with_detection": 0.023066485753052916,
  "ft_uav_seq_coco_s42_share_empty_tiles_with_detection": 0.023066485753052916,
+ "ft_uav_seq_stretch_fullval_s42_share_empty_tiles_with_detection": 0.023066485753052916,
  "ft_uav_seq_stretch_s123_share_empty_tiles_with_detection": 0.025780189959294438,
  "ft_uav_seq_stretch_s3407_share_empty_tiles_with_detection": 0.014925373134328358,
- "ft_uav_seq_stretch_s42_share_empty_tiles_with_detection": 0.023066485753052916
+ "ft_uav_seq_stretch_s42_share_empty_tiles_with_detection": 0.008141112618724558
 }

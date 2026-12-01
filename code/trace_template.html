@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bozulma izleme</title>
+<style>
+:root{--bg:#f6f6f4;--fg:#1d1d1b;--muted:#6b6b66;--card:#fff;--line:#d8d8d2;--acc:#1f5fbf;--ok:#2e8b57;--bad:#c0392b}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b1a;--fg:#ecece8;--muted:#a3a39c;--card:#262624;--line:#3b3b38;--acc:#79a8ff;--ok:#5cc98a;--bad:#ff7b6b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,sans-serif}
+header{display:flex;gap:12px;align-items:center;padding:8px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header b{font-size:15px}#prog{color:var(--muted)}main{display:flex;gap:16px;padding:12px 16px;flex-wrap:wrap}
+#wrap{position:relative;background:#000;flex:none}canvas{display:block;cursor:crosshair}
+aside{flex:1;min-width:280px;max-width:440px}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}
+button{font:inherit;padding:6px 10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;margin:2px}
+button.on{outline:2px solid var(--acc)}button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+.k{display:inline-block;min-width:18px;padding:0 4px;border:1px solid var(--line);border-radius:4px;font-size:12px;text-align:center;margin-right:4px}
+.muted{color:var(--muted)}#done{color:var(--ok);font-weight:600}.cls{font-weight:700;font-size:15px}
+ul{margin:6px 0;padding-left:20px}li{margin:3px 0}
+#help{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-start;justify-content:center;overflow:auto;z-index:9;padding:20px 12px}
+#help .box{background:var(--card);color:var(--fg);max-width:980px;width:100%;border-radius:10px;padding:18px 22px}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:10px 0}
+.ex figure{margin:0;border:1px solid var(--line);border-radius:8px;padding:8px}.ex figcaption{font-size:13px;margin-top:6px}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+h2{font-size:18px;margin:4px 0 8px}h3{font-size:15px;margin:14px 0 4px}
+</style></head><body>
+<header><b>Bozulma izleme</b><span id="prog"></span>
+<button id="prev">&larr; Önceki</button><button id="next">Sonraki &rarr;</button>
+<button id="hlp">? Açıklama ve örnekler</button>
+<button id="exp">Sonuçları indir (JSON)</button><span id="done"></span></header>
+<main><div id="wrap"><canvas id="cv"></canvas></div>
+<aside>
+<div class="card" id="instr"></div>
+<div class="card" id="ctrl"></div>
+<div class="card muted" style="font-size:12px">Çalışmanız bu tarayıcıda otomatik saklanır; sayfayı kapatıp açtığınızda kaldığınız yerden devam edersiniz. Bitince <b>Sonuçları indir</b> düğmesine basın ve <b>trace_results.json</b> dosyasını gönderin.</div>
+</aside></main>
+
+<div id="help"><div class="box">
+<h2>Ne yapıyoruz ve neden?</h2>
+<p>Makalede bozulma miktarı etiket kutularından yaklaşık olarak hesaplanıyor: çizgisel çatlakta kutunun köşegeni çatlak uzunluğu, ağ çatlağı ve çukurda kutunun alanı bozulma alanı sayılıyor. Hakem bu yaklaşımın gerçek uzunluk ve alanla ne kadar uyuştuğunun aynı veri üzerinde gösterilmesini istedi. Siz her öğede <b>tek bir etiket kutusunun içindeki</b> gerçek çatlak çizgisini ya da bozulmuş alanı çizeceksiniz; program sonra çizdiğiniz uzunluğu kutunun köşegeniyle, çizdiğiniz alanı kutunun alanıyla karşılaştıracak.</p>
+<p>Toplam 75 öğe var: 40 çizgisel çatlak, 20 ağ (blok) çatlağı, 15 çukur. Her öğe bir dakikadan kısa sürer. Mükemmel hassasiyet gerekmez; çatlağın gidişatını ve alanın sınırını makul biçimde yakalamanız yeterli.</p>
+
+<h3>1. Çizgisel çatlak (kırmızı kesikli kutu): merkez çizgisini izleyin</h3>
+<ul>
+<li>Çatlağın <b>ortasından</b>, kutuya girdiği yerden çıktığı yere kadar tıklayarak ilerleyin. Her tıklama bir köşe noktasıdır; noktalar düz çizgiyle birleşir.</li>
+<li>Düz kısımlarda seyrek, kıvrımlarda sık tıklayın (genellikle 4–15 nokta yeterli). Çatlak zikzak yapıyorsa zikzağı izleyin, kestirmeden gitmeyin.</li>
+<li>Bitince <span class="k">Enter</span>. Kutuda <b>dal</b> ya da <b>ikinci bir çatlak</b> varsa onu ayrı bir çizgi olarak çizin (yeniden tıklamaya başlayın, Enter).</li>
+<li>Yalnız <b>kutunun içini</b> çizin; çatlak kutunun dışına devam ediyorsa kutu kenarında durun.</li>
+<li>Çatlak bir yerde kayboluyor, sonra yeniden başlıyorsa iki ayrı parça çizin; görünmeyen aralığı birleştirmeyin.</li>
+</ul>
+<div class="ex">
+<figure><svg viewBox="0 0 260 170" width="100%"><rect width="260" height="170" fill="#6d6d6a"/><path d="M30 40 L60 52 L78 70 L104 76 L130 98 L150 104 L176 126 L214 138" stroke="#2a2a28" stroke-width="5" fill="none" stroke-linejoin="round"/><rect x="22" y="30" width="200" height="118" fill="none" stroke="#ff3b30" stroke-width="2" stroke-dasharray="7 5"/><polyline points="30,40 60,52 78,70 104,76 130,98 150,104 176,126 214,138" fill="none" stroke="#00ff88" stroke-width="2"/><g fill="#00ff88"><rect x="28" y="38" width="4" height="4"/><rect x="58" y="50" width="4" height="4"/><rect x="76" y="68" width="4" height="4"/><rect x="102" y="74" width="4" height="4"/><rect x="128" y="96" width="4" height="4"/><rect x="148" y="102" width="4" height="4"/><rect x="174" y="124" width="4" height="4"/><rect x="212" y="136" width="4" height="4"/></g></svg>
+<figcaption><span class="ok">Doğru:</span> noktalar çatlağın ortasında, kıvrımlar izlenmiş, kutunun bir ucundan diğerine.</figcaption></figure>
+<figure><svg viewBox="0 0 260 170" width="100%"><rect width="260" height="170" fill="#6d6d6a"/><path d="M30 40 L60 52 L78 70 L104 76 L130 98 L150 104 L176 126 L214 138" stroke="#2a2a28" stroke-width="5" fill="none" stroke-linejoin="round"/><rect x="22" y="30" width="200" height="118" fill="none" stroke="#ff3b30" stroke-width="2" stroke-dasharray="7 5"/><polyline points="30,40 214,138" fill="none" stroke="#00ff88" stroke-width="2"/><g fill="#00ff88"><rect x="28" y="38" width="4" height="4"/><rect x="212" y="136" width="4" height="4"/></g></svg>
+<figcaption><span class="bad">Yanlış:</span> yalnız iki uç tıklanmış; bu köşegenle aynı şeyi verir, kıvrımlar kaybolur.</figcaption></figure>
+<figure><svg viewBox="0 0 260 170" width="100%"><rect width="260" height="170" fill="#6d6d6a"/><path d="M30 120 L80 104 L120 96 L170 80 L220 66" stroke="#2a2a28" stroke-width="5" fill="none"/><path d="M120 96 L134 70 L150 44" stroke="#2a2a28" stroke-width="4" fill="none"/><rect x="22" y="36" width="206" height="96" fill="none" stroke="#ff3b30" stroke-width="2" stroke-dasharray="7 5"/><polyline points="30,120 80,104 120,96 170,80 220,66" fill="none" stroke="#00ff88" stroke-width="2"/><polyline points="120,96 134,70 150,44" fill="none" stroke="#00ff88" stroke-width="2"/></svg>
+<figcaption><span class="ok">Dal varsa:</span> ana çatlak bir çizgi (Enter), dal ikinci çizgi (Enter).</figcaption></figure>
+</div>
+
+<h3>2. Ağ (blok) çatlağı (mavi kesikli kutu): çatlaklı alanın dış sınırını çizin</h3>
+<ul>
+<li>Birbirine bağlı çatlakların kapladığı bölgenin <b>dış çevresine</b> tıklayarak bir çokgen oluşturun; <span class="k">Enter</span> ile çokgen kendiliğinden kapanır.</li>
+<li>Çatlakların arasındaki sağlam küçük parçalar (hücreler) alanın içinde kalır; onları ayrıca çıkarmayın. Ama ağın dışında kalan <b>sağlam kaplama</b> alana girmesin.</li>
+<li>Kutuda birbirinden ayrık iki çatlaklı bölge varsa her birini ayrı çokgen olarak çizin.</li>
+<li>Kutu kenarını aşmayın; bölge kutu dışına taşıyorsa kutu kenarı boyunca kapatın.</li>
+</ul>
+<div class="ex">
+<figure><svg viewBox="0 0 260 170" width="100%"><rect width="260" height="170" fill="#6d6d6a"/><g stroke="#2a2a28" stroke-width="3" fill="none"><path d="M70 60 L110 50 L150 62 L170 90 L150 120 L104 126 L72 104 Z"/><path d="M110 50 L112 90 L104 126"/><path d="M72 84 L170 90"/><path d="M150 62 L136 120"/></g><rect x="40" y="28" width="170" height="122" fill="none" stroke="#2f80ff" stroke-width="2" stroke-dasharray="7 5"/><polygon points="66,58 110,46 154,58 176,90 154,124 104,130 68,106" fill="rgba(255,0,255,.12)" stroke="#ff00ff" stroke-width="2"/></svg>
+<figcaption><span class="ok">Doğru:</span> çokgen çatlak ağını sarıyor; kutunun ağ dışındaki sağlam kısmı dışarıda kalıyor.</figcaption></figure>
+<figure><svg viewBox="0 0 260 170" width="100%"><rect width="260" height="170" fill="#6d6d6a"/><g stroke="#2a2a28" stroke-width="3" fill="none"><path d="M70 60 L110 50 L150 62 L170 90 L150 120 L104 126 L72 104 Z"/><path d="M110 50 L112 90 L104 126"/><path d="M72 84 L170 90"/></g><rect x="40" y="28" width="170" height="122" fill="none" stroke="#2f80ff" stroke-width="2" stroke-dasharray="7 5"/><polygon points="40,28 210,28 210,150 40,150" fill="rgba(255,0,255,.12)" stroke="#ff00ff" stroke-width="2"/></svg>
+<figcaption><span class="bad">Yanlış:</span> kutunun tamamı çizilmiş; ölçmek istediğimiz fark kaybolur.</figcaption></figure>
+</div>
+
+<h3>3. Çukur (sarı kesikli kutu): çukurun kenarını çizin</h3>
+<ul>
+<li>Çukurun (malzemenin koptuğu, koyu ve çökük görünen bölgenin) <b>kenarı boyunca</b> 6–15 noktayla çokgen çizin, <span class="k">Enter</span>.</li>
+<li>Çevresindeki çatlaklar ya da ıslak leke alana dahil edilmez; yalnız çukurun kendisi.</li>
+<li>Kutuda birden fazla çukur varsa her birini ayrı çizin.</li>
+</ul>
+<div class="ex">
+<figure><svg viewBox="0 0 260 170" width="100%"><rect width="260" height="170" fill="#6d6d6a"/><path d="M96 70 Q120 52 150 64 Q172 82 160 104 Q136 122 108 110 Q86 92 96 70 Z" fill="#3a3a37"/><rect x="70" y="40" width="120" height="96" fill="none" stroke="#ffcc00" stroke-width="2" stroke-dasharray="7 5"/><polygon points="96,70 120,56 150,64 166,84 160,104 136,118 108,110 90,90" fill="rgba(255,0,255,.12)" stroke="#ff00ff" stroke-width="2"/></svg>
+<figcaption><span class="ok">Doğru:</span> çokgen çukurun kenarını izliyor; kutu köşelerindeki sağlam kaplama dışarıda.</figcaption></figure>
+</div>
+
+<h3>Özel durumlar ve tuşlar</h3>
+<ul>
+<li>Kutunun içinde bozulma göremiyorsanız: <b>“Kutuda görünür bozulma yok”</b>. Bozulma var ama sınırı ya da gidişatı kestirilemiyorsa: <b>“Emin değilim”</b>. Bu öğeler analizde ayrıca sayılır, sorun değildir.</li>
+<li><span class="k">Enter</span> şekli bitirir, <span class="k">Z</span> son noktayı (şekil bittiyse son şekli) geri alır, <b>Temizle</b> öğeyi sıfırlar, <span class="k">←</span> <span class="k">→</span> öğeler arasında geçer. Sonraki öğeye geçince yarım kalan şekil otomatik bitirilir.</li>
+<li>Görüntü kutunun çevresinden biraz pay bırakılarak büyütülmüştür. Çatlak çok ince ya da soluksa ortalama gidişatını izleyin.</li>
+<li>İstediğiniz zaman ara verebilirsiniz; sonuçlar tarayıcıda saklanır. Bu pencereyi üstteki <b>? Açıklama ve örnekler</b> düğmesiyle yeniden açabilirsiniz.</li>
+</ul>
+<p style="text-align:right"><button id="hclose" class="pri">Anladım, başla</button></p>
+</div></div>
+
+<script>
+/*ITEMS*/
+const KEY='trace_results_v1';
+let R={};try{R=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){R={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(R))}catch(e){}};
+let idx=0;try{idx=+localStorage.getItem(KEY+'_idx')||0}catch(e){}
+const cv=document.getElementById('cv'),cx=cv.getContext('2d');let img=new Image(),cur=null,sc=1;
+const NAME={0:'Çizgisel çatlak',1:'Ağ (blok) çatlağı',2:'Çukur'},COL={0:'#ff3b30',1:'#2f80ff',2:'#ffcc00'};
+const help=document.getElementById('help');
+function showHelp(v){help.style.display=v?'flex':'none';try{localStorage.setItem(KEY+'_seen','1')}catch(e){}}
+function it(){return ITEMS[idx]}
+function kind(){return it().cls===0?'line':'area'}
+function rec(){const i=it();if(!R[i.id])R[i.id]={shapes:[],flag:null};return R[i.id]}
+function size(){const i=it(),w=i.crop[2]-i.crop[0],h=i.crop[3]-i.crop[1];
+ const M=Math.max(360,Math.min(window.innerHeight-90,window.innerWidth-480,900));sc=Math.min(M/w,M/h);cv.width=Math.round(w*sc);cv.height=Math.round(h*sc);draw()}
+function load(){cur=null;img=new Image();img.onload=size;img.src=it().img;panel();prog();try{localStorage.setItem(KEY+'_idx',idx)}catch(e){}}
+function prog(){const d=ITEMS.filter(x=>R[x.id]&&(R[x.id].shapes.length||R[x.id].flag)).length;
+ document.getElementById('prog').textContent=`Öğe ${idx+1}/${ITEMS.length}, tamamlanan ${d}/${ITEMS.length}`;
+ document.getElementById('done').textContent=d===ITEMS.length?'Tüm öğeler tamamlandı, sonuçları indirin':''}
+const toC=p=>[(p[0]-it().crop[0])*sc,(p[1]-it().crop[1])*sc];
+function draw(){const i=it();cx.clearRect(0,0,cv.width,cv.height);if(img.complete)cx.drawImage(img,0,0,cv.width,cv.height);
+ const a=toC([i.box[0],i.box[1]]),b=toC([i.box[2],i.box[3]]);cx.lineWidth=2;cx.strokeStyle=COL[i.cls];cx.setLineDash([7,5]);cx.strokeRect(a[0],a[1],b[0]-a[0],b[1]-a[1]);cx.setLineDash([]);
+ const r=rec();for(const sh of r.shapes.concat(cur?[cur]:[])){cx.strokeStyle=sh.kind==='line'?'#00ff88':'#ff00ff';cx.lineWidth=2;cx.beginPath();
+  sh.pts.forEach((p,k)=>{const q=toC(p);k?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1])});if(sh.kind==='area'&&sh!==cur)cx.closePath();cx.stroke();
+  for(const p of sh.pts){const q=toC(p);cx.fillStyle=cx.strokeStyle;cx.fillRect(q[0]-2,q[1]-2,4,4)}}}
+function panel(){const i=it(),r=rec(),ins=document.getElementById('instr'),c=document.getElementById('ctrl');
+ ins.innerHTML=i.cls===0?`<div class="cls" style="color:${COL[0]}">${NAME[0]}</div><p>Kesikli kutunun <b>içinde</b>, çatlağın <b>ortasından</b> kutuya girdiği yerden çıktığı yere kadar tıklayın; kıvrımlarda sık tıklayın. Bitince <span class="k">Enter</span>. Dal ya da ikinci çatlak varsa ayrı çizgi olarak çizin.</p>`
+  :`<div class="cls" style="color:${COL[i.cls]}">${NAME[i.cls]}</div><p>Kesikli kutunun <b>içinde</b> ${i.cls===1?'birbirine bağlı çatlakların kapladığı bölgenin dış sınırını':'çukurun kenarını'} tıklayarak çizin, <span class="k">Enter</span> ile kapatın. ${i.cls===1?'Ağ dışındaki sağlam kaplamayı katmayın.':'Çevredeki çatlak ve lekeleri katmayın.'} Ayrık bölgeleri ayrı çizin.</p><p class="muted">Örnekler için <b>? Açıklama ve örnekler</b>.</p>`;
+ c.innerHTML=`<div><button id="fin"><span class="k">Enter</span>Şekli bitir</button><button id="und"><span class="k">Z</span>Geri al</button><button id="clr">Temizle</button></div>
+ <div style="margin-top:6px"><button id="nod" class="${r.flag==='no_visible'?'on':''}">Kutuda görünür bozulma yok</button><button id="uns" class="${r.flag==='unsure'?'on':''}">Emin değilim</button></div>
+ <p class="muted">Bu öğedeki şekil sayısı: ${r.shapes.length}. Ok tuşlarıyla öğeler arasında geçebilirsiniz.</p>`;
+ fin.onclick=finish;und.onclick=undo;clr.onclick=()=>{r.shapes=[];cur=null;save();panel();draw();prog()};
+ nod.onclick=()=>{r.flag=r.flag==='no_visible'?null:'no_visible';save();panel();prog()};uns.onclick=()=>{r.flag=r.flag==='unsure'?null:'unsure';save();panel();prog()}}
+function finish(){const need=kind()==='line'?2:3;if(cur&&cur.pts.length>=need){rec().shapes.push(cur);rec().flag=null;save()}cur=null;draw();panel();prog()}
+function undo(){if(cur&&cur.pts.length){cur.pts.pop();if(!cur.pts.length)cur=null}else{const r=rec();if(r.shapes.length){cur=r.shapes.pop();save()}}draw();panel()}
+cv.addEventListener('click',e=>{const b=cv.getBoundingClientRect(),i=it();const p=[i.crop[0]+(e.clientX-b.left)/sc,i.crop[1]+(e.clientY-b.top)/sc];
+ if(!cur)cur={kind:kind(),pts:[]};cur.pts.push(p.map(v=>Math.round(v*10)/10));draw()});
+function go(d){if(cur)finish();idx=Math.max(0,Math.min(ITEMS.length-1,idx+d));load()}
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);hlp.onclick=()=>showHelp(true);hclose.onclick=()=>showHelp(false);
+document.addEventListener('keydown',e=>{if(help.style.display==='flex'){if(e.key==='Escape')showHelp(false);return}
+ if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key==='Enter')finish();else if(e.key==='z'||e.key==='Z')undo()});
+exp.onclick=()=>{const blob=new Blob([JSON.stringify({saved:new Date().toISOString(),results:R},null,1)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='trace_results.json';a.click()};
+window.addEventListener('resize',size);load();
+let seen=null;try{seen=localStorage.getItem(KEY+'_seen')}catch(e){}if(!seen)showHelp(true);
+</script></body></html>

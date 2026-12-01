@@ -1,0 +1,938 @@
+{
+ "saved": "2026-12-01T07:55:30.275Z",
+ "results": {
+  "lr_00519_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00525_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00529_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00401_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00447_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00443_top_left_g01": {
+   "label": "none"
+  },
+  "lr_00510_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00481_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00077_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00072_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00083_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00437_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00464_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00059_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00002_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00067_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00075_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00004_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00012_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00429_top_right_g01": {
+   "label": "none"
+  },
+  "lr_00015_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00046_bottom_left_g01": {
+   "label": "none"
+  },
+  "lr_00427_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00492_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00071_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00528_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00433_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00369_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00405_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00022_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00018_bottom_left_g01": {
+   "label": "none"
+  },
+  "lr_00016_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00474_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00012_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00071_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00014_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00012_bottom_left_g01": {
+   "label": "none"
+  },
+  "lr_00040_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00518_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00060_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00030_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00031_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00089_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00399_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00367_top_right_g01": {
+   "label": "none"
+  },
+  "lr_00027_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00442_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00512_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00038_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00396_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00007_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00001_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00396_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00002_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00464_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00439_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00437_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00496_top_left_g01": {
+   "label": "unsure"
+  },
+  "lr_00066_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00389_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00060_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00483_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00038_bottom_left_g01": {
+   "label": "active"
+  },
+  "lr_00069_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00441_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00026_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00023_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00413_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00001_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00064_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00421_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00007_bottom_right_g00": {
+   "label": "none"
+  },
+  "lr_00061_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00015_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00033_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00500_top_left_g01": {
+   "label": "unsure"
+  },
+  "lr_00419_bottom_left_g00": {
+   "label": "repair"
+  },
+  "lr_00425_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00407_top_right_g01": {
+   "label": "none"
+  },
+  "lr_00070_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00451_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00033_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00398_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00413_top_left_g00": {
+   "label": "repair"
+  },
+  "lr_00384_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00055_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00022_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00004_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00078_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00017_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00468_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00495_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00387_bottom_right_g01": {
+   "label": "unsure"
+  },
+  "lr_00010_bottom_left_g01": {
+   "label": "active"
+  },
+  "lr_00468_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00387_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00018_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00006_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00500_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00499_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00501_bottom_left_g01": {
+   "label": "unsure"
+  },
+  "lr_00063_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00527_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00071_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00091_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00396_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00520_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00481_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00408_top_right_g01": {
+   "label": "none"
+  },
+  "lr_00007_bottom_left_g01": {
+   "label": "active"
+  },
+  "lr_00084_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00013_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00039_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00013_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00402_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00524_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00396_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00040_top_left_g01": {
+   "label": "none"
+  },
+  "lr_00078_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00509_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00468_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00072_bottom_left_g01": {
+   "label": "active"
+  },
+  "lr_00420_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00066_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00030_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00083_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00016_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00025_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00017_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00501_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00076_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00060_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00498_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00423_top_right_g01": {
+   "label": "none"
+  },
+  "lr_00075_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00365_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00393_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00086_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00427_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00027_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00021_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00059_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00084_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00044_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00506_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00366_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00075_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00011_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00067_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00527_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00390_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00067_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00027_bottom_left_g01": {
+   "label": "none"
+  },
+  "lr_00086_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00426_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00032_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00405_top_left_g00": {
+   "label": "repair"
+  },
+  "lr_00062_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00498_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00043_top_left_g01": {
+   "label": "none"
+  },
+  "lr_00515_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00467_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00510_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00516_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00527_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00475_bottom_left_g00": {
+   "label": "repair"
+  },
+  "lr_00516_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00018_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00383_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00411_bottom_right_g00": {
+   "label": "none"
+  },
+  "lr_00445_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00024_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00076_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00014_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00503_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00385_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00442_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00504_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00062_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00366_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00012_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00026_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00055_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00027_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00026_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00009_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00476_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00063_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00063_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00035_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00519_bottom_right_g00": {
+   "label": "none"
+  },
+  "lr_00430_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00523_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00017_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00072_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00079_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00442_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00520_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00042_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00526_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00034_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00008_top_right_g00": {
+   "label": "none"
+  },
+  "lr_00490_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00010_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00066_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00422_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00025_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00062_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00067_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00508_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00009_top_right_g00": {
+   "label": "none"
+  },
+  "lr_00402_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00038_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00042_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00019_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00081_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00394_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00428_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00399_top_right_g01": {
+   "label": "none"
+  },
+  "lr_00424_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00039_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00034_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00085_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00091_bottom_left_g00": {
+   "label": "repair"
+  },
+  "lr_00082_bottom_left_g00": {
+   "label": "repair"
+  },
+  "lr_00024_top_left_g01": {
+   "label": "none"
+  },
+  "lr_00469_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00520_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00379_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00505_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00056_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00481_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00002_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00002_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00003_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00085_bottom_left_g00": {
+   "label": "repair"
+  },
+  "lr_00532_bottom_left_g01": {
+   "label": "active"
+  },
+  "lr_00428_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00368_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00427_top_left_g01": {
+   "label": "repair"
+  },
+  "lr_00012_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00521_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00071_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00368_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00471_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00059_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00397_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00405_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00011_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00394_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00448_top_right_g00": {
+   "label": "none"
+  },
+  "lr_00045_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00514_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00008_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00006_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00473_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00057_bottom_left_g01": {
+   "label": "none"
+  },
+  "lr_00472_top_left_g01": {
+   "label": "none"
+  },
+  "lr_00433_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00035_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00091_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00368_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00043_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00443_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00491_top_right_g00": {
+   "label": "none"
+  },
+  "lr_00073_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00394_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00382_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00375_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00081_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00427_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00033_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00005_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00058_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00079_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00041_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00368_bottom_right_g00": {
+   "label": "repair"
+  },
+  "lr_00036_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00035_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00367_bottom_left_g00": {
+   "label": "none"
+  },
+  "lr_00073_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00062_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00393_bottom_right_g01": {
+   "label": "none"
+  },
+  "lr_00421_bottom_left_g00": {
+   "label": "repair"
+  },
+  "lr_00488_top_right_g00": {
+   "label": "repair"
+  },
+  "lr_00059_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00014_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00057_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00516_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00503_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00039_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00374_top_right_g01": {
+   "label": "repair"
+  },
+  "lr_00028_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00076_top_left_g00": {
+   "label": "active"
+  },
+  "lr_00443_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00529_top_left_g01": {
+   "label": "active"
+  },
+  "lr_00033_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00017_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00520_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00435_top_right_g00": {
+   "label": "active"
+  },
+  "lr_00062_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00438_top_left_g00": {
+   "label": "none"
+  },
+  "lr_00476_bottom_right_g01": {
+   "label": "repair"
+  },
+  "lr_00056_bottom_left_g00": {
+   "label": "active"
+  },
+  "lr_00059_top_right_g01": {
+   "label": "active"
+  },
+  "lr_00057_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00021_bottom_right_g01": {
+   "label": "active"
+  },
+  "lr_00388_bottom_left_g01": {
+   "label": "repair"
+  },
+  "lr_00064_bottom_right_g00": {
+   "label": "active"
+  },
+  "lr_00032_bottom_left_g01": {
+   "label": "active"
+  },
+  "lr_00066_top_left_g00": {
+   "label": "active"
+  }
+ }
+}

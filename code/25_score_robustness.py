@@ -111,7 +111,7 @@ for d, runs in DET.items():
                  ndet_S=np.mean([r(S_r, x.n_det.values) for x in Gp]), ndet_Sext=np.mean([r(E_r, x.n_det.values) for x in Gp]), ntiles_S=r(S_r, nt))
         o['S_minus_ndet'] = o['S'] - o['ndet_S']; o['Sext_minus_ndet'] = o['Sext'] - o['ndet_Sext']; o['S_minus_ntiles'] = o['S'] - o['ntiles_S']
         return o
-    point = stats(np.arange(len(Gref))); ci = RA.boot(gblk, stats, 1000, seed=7)
+    point = stats(np.arange(len(Gref))); ci = RA.boot(gblk, stats, 1000, seed=1)
     out['paired'][d] = {k: dict(point=float(point[k]), ci=ci[k], p_le0=None) for k in point}
     # share of bootstrap replicates with a non-positive difference
     rng = np.random.default_rng(7); bl = pd.unique(gblk); pos = {b: np.where(gblk == b)[0] for b in bl}; D_ = []

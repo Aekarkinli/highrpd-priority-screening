@@ -36,8 +36,8 @@ def predict_cache(run, stems, img_dir, key, device):
     from ultralytics import YOLO
     m = YOLO(f'runs/{run}/weights/best.pt'); out = {}
     paths = [os.path.abspath(f'{img_dir}/{s}.jpg') for s in stems]
-    for i in range(0, len(paths), 16):
-        for r in m.predict(paths[i:i + 16], imgsz=640, conf=0.05, iou=0.7, verbose=False, device=device, half=(device != 'cpu')):
+    for i in range(0, len(paths), 8):
+        for r in m.predict(paths[i:i + 8], imgsz=640, conf=0.05, iou=0.7, verbose=False, device=device, half=(device != 'cpu')):
             b = r.boxes; st = os.path.splitext(os.path.basename(r.path))[0]
             out[st] = [[int(c), *map(float, x), float(p)] for c, x, p in zip(b.cls.cpu().numpy(), b.xywhn.cpu().numpy(), b.conf.cpu().numpy())]
     os.makedirs(os.path.dirname(path), exist_ok=True); json.dump(out, open(path, 'w')); return out

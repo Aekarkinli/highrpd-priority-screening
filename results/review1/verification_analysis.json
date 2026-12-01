@@ -1,0 +1,45 @@
+{
+ "B": {
+  "shares": {
+   "control": {
+    "distress": 0.025,
+    "none": 0.275,
+    "repair": 0.7
+   },
+   "unannotated": {
+    "distress": 0.0,
+    "none": 0.7181818181818181,
+    "repair": 0.2818181818181818
+   }
+  },
+  "counts": {
+   "control": {
+    "distress": 1,
+    "none": 11,
+    "repair": 28
+   },
+   "unannotated": {
+    "distress": 0,
+    "none": 79,
+    "repair": 31
+   }
+  },
+  "pool": {
+   "unannotated_with_detection": 210,
+   "annotated_with_detection": 976,
+   "unannotated": 390,
+   "all_valid": 1626
+  },
+  "estimated_unannotated_tiles_with_detection": {
+   "distress": 0.0,
+   "repair": 59.18181818181818,
+   "none": 150.8181818181818,
+   "unsure": 0.0
+  },
+  "yield_top10_seed42": {
+   "annotated": 0.8980368098159509,
+   "verified": 0.8980368098159509,
+   "verified_incl_repair": 0.9267718906860012
+  }
+ }
+}
